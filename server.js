@@ -35,7 +35,7 @@ app.use("/api/newsletter", require("./routes/newsletterRoutes"));
 
 // ✅ MongoDB connection
 mongoose
-  .connect(process.env.MONGO_URI || "mongodb://127.0.0.1:27017/authDB")
+  .connect(process.env.MONGO_URI || "mongodb+srv://paulrenine:<db_password>@cracker.gg05msa.mongodb.net/?appName=Cracker")
   .then(() => console.log("MongoDB Connected"))
   .catch((err) => console.log("Mongo Error:", err));
   
